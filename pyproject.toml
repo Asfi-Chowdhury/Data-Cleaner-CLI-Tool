@@ -1,0 +1,21 @@
+[project]
+name = "dataclean"
+version = "0.1.0"
+description = "A CLI utility for inspecting, cleaning, filtering, and converting CSV/Excel/JSON datasets."
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "tabulate>=0.9",
+]
+
+[project.scripts]
+dataclean = "dataclean.cli:cli"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["dataclean*"]
